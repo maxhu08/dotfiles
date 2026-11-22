@@ -1,26 +1,30 @@
-// * keybinds to make vim easier *
-
 [
-  // terminal
+  // Integrated terminal
   {
     "key": "ctrl+;",
+    "command": "workbench.action.terminal.toggleTerminal"
+  },
+  {
+    "key": "ctrl+j",
     "command": "workbench.action.terminal.toggleTerminal"
   },
   {
     "key": "ctrl+shift+;",
     "command": "workbench.action.terminal.new"
   },
-  // codex
   {
-    "key": "ctrl+shift+c",
-    "command": "chatgpt.openSidebar"
+    "key": "ctrl+shift+j",
+    "command": "workbench.action.terminal.new"
   },
-  // open command palette
+
+  // Quick Open
   {
     "key": "ctrl+space",
     "command": "workbench.action.quickOpen"
   },
-  // move up and down in suggestions box
+
+  // Vim-friendly list navigation
+  // Suggestions
   {
     "key": "ctrl+n",
     "command": "selectNextSuggestion",
@@ -31,7 +35,8 @@
     "command": "selectPrevSuggestion",
     "when": "editorTextFocus && suggestWidgetVisible"
   },
-  // move up and down in quick fix box
+
+  // Quick Fix
   {
     "key": "ctrl+n",
     "command": "selectNextCodeAction",
@@ -42,7 +47,8 @@
     "command": "selectPrevCodeAction",
     "when": "editorFocus && !suggestWidgetVisible"
   },
-  // move up and down in quick open file box
+
+  // Quick Open results
   {
     "key": "ctrl+n",
     "command": "workbench.action.quickOpenNavigateNext",
