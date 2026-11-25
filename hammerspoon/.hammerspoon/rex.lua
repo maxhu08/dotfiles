@@ -1,5 +1,5 @@
 local bundleID = "com.superlogical.rex"
-local appName = "Rex Beta"
+local appName = "Rex"
 
 -- center newly created Rex windows
 local function positionWindow(win)
