@@ -1,5 +1,6 @@
 # aliases
 
+alias c "code ."
 alias zc "zi; and code ."
 
 if command -sq eza
