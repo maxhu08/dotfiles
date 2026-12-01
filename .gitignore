@@ -1,4 +1,10 @@
-# keep only VS Code settings and keybindings in the platform-specific packages
+# macOS Finder metadata
+.DS_Store
+
+# VS Code: keep only settings and keybindings in each platform package.
+# Unignore each parent directory so Git can find the two files.
+
+# Linux
 vscode-linux/*
 !vscode-linux/.config/
 vscode-linux/.config/*
@@ -9,6 +15,7 @@ vscode-linux/.config/Code/User/*
 !vscode-linux/.config/Code/User/settings.json
 !vscode-linux/.config/Code/User/keybindings.json
 
+# macOS
 vscode-macos/*
 !vscode-macos/Library/
 vscode-macos/Library/*
@@ -21,12 +28,10 @@ vscode-macos/Library/Application Support/Code/User/*
 !vscode-macos/Library/Application Support/Code/User/settings.json
 !vscode-macos/Library/Application Support/Code/User/keybindings.json
 
-# zsh completion cache
+# Zsh completion cache
 zsh/.zcompdump
 zsh/.zcompdump*
 
-# copilot fish
+# Fish: local Copilot completion and universal variables
 /fish/.config/fish/completions/copilot.fish
-
-# Fish universal variables, managed locally by Fish
 /fish/.config/fish/fish_variables
