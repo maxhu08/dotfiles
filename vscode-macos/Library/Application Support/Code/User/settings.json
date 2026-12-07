@@ -28,6 +28,9 @@
     "editor.wordWrap": "bounded",
     "editor.wordWrapColumn": 100
   },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
   "html.format.contentUnformatted": "",
 
   // files and explorer
